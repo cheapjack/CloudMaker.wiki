@@ -1,4 +1,8 @@
 ## Admins
+If you are given Admin permissions you can access these powerful commands
+
+
+### Multiverse
 
 ### Plug-Ins
 
