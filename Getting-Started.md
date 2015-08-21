@@ -4,7 +4,11 @@ On entry you will be set as a default user: you can build but not destroy the FA
 
 ## Basic Commands
 
-### WorldEdit
+### Builders
+
+You can build anywhere but some areas are protected and you will need to be members of these areas in order to build. Find an administrator if you want to join a protected area or leave a message on a sign with your username with a request.
+
+### WorldEdit Admins
 
 ```//pos1 - set position 1```
 
