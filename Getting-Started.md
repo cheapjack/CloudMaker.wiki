@@ -1,6 +1,6 @@
 ## Getting Started
 
-On entry you will be set as a default user: you can build but not destroy the FACT centre and other protected buildings 
+On entry you will be set as a default user: you can build in most areas but not the FACT centre and other protected buildings 
 
 ## Basic Commands
 
