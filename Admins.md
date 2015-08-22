@@ -1,8 +1,15 @@
 ## Admins
-If you are given Admin permissions you can access these powerful commands
+If you are given `Admin` group permissions or `Op` you can access these powerful commands
 
 
 ### Multiverse
+![Multiverse 2 Logo](http://i.imgur.com/YOA2Oq3.png)
+
+##### Description
+Generate, manage and move between worlds with world-generators portals and more
+
+##### Useage:
+`/mv tp <world>`
 
 ### Plug-Ins
 
@@ -10,7 +17,7 @@ If you are given Admin permissions you can access these powerful commands
 ##### Description
 A fairly simple plugin that allows for import of image files into the Minecraft.
 
-##### Use:
+##### Useage:
 `/ii image.file [height]` - This will import image file from ImageImport/data/ folder into the world starting at your location and building into the direction you are facing.
 
 ##### Video:
@@ -24,3 +31,6 @@ http://dev.bukkit.org/bukkit-plugins/imageimport/
 
 Essentials provides admins the tools to manange all the users on the minecraft server
 [Documentation](http://wiki.mc-ess.net)
+
+#### ScriptCraft
+WalterHiggins brilliant ScriptCraft system for coding in minecraft
