@@ -30,6 +30,7 @@ http://dev.bukkit.org/bukkit-plugins/imageimport/
 ![essentials image](http://wiki.mc-ess.net/build/img.png)
 
 Essentials provides admins the tools to manange all the users on the minecraft server
+[Commands](http://wiki.mc-ess.net/wiki/Group_Manager/Commands)
 [Documentation](http://wiki.mc-ess.net)
 
 #### ScriptCraft
