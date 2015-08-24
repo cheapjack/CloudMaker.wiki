@@ -7,6 +7,7 @@ If you are given `Admin` group permissions or `Op` you can access these powerful
 
 ##### Description
 Generate, manage and move between worlds with world-generators portals and more
+[Repo & Wiki here](https://github.com/Multiverse/Multiverse-Core)
 
 ##### Useage:
 `/mv tp <world>`
